@@ -1,0 +1,6 @@
+{
+  "dependencies": {},
+  "devDependencies": {
+    "@upstash/context7-mcp": "^2.2.1"
+  }
+}
