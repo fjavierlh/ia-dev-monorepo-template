@@ -3,6 +3,10 @@
     "context7": {
       "command": "bun",
       "args": ["./node_modules/.bin/context7-mcp"]
+    },
+    "playwright": {
+      "command": "bun",
+      "args": ["./node_modules/.bin/playwright-mcp"]
     }
   }
 }
